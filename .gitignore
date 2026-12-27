@@ -1,0 +1,25 @@
+# Python and MkDocs
+.venv/
+site/
+__pycache__/
+.cache/
+*.pyc
+.DS_Store
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+
+# Terraform build products and local variable values
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log

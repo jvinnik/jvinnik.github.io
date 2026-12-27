@@ -1,0 +1,54 @@
+site_name: JoJo Cloud Security
+site_description: AWS security labs, infrastructure as code, and technical notes
+site_url: https://jvinnik.github.io/
+repo_url: https://github.com/jvinnik/jvinnik.github.io
+repo_name: jvinnik/jvinnik.github.io
+edit_uri: edit/main/docs/
+strict: true
+
+theme:
+  name: material
+  font: false
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - tables
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Home: index.md
+  - AWS Security Labs:
+      - Lab catalog: aws-labs/index.md
+  - Terraform: terraform/index.md
+  - Templates:
+      - Lab documentation: guides/lab-template.md
