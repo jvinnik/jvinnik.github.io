@@ -1,4 +1,4 @@
-# Lab documentation template
+# Lab documentation template - DRAFT
 
 Copy this structure when adding a new lab page. Replace placeholders with actual configurations and tested results.
 
