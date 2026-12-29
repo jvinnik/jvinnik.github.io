@@ -1,4 +1,4 @@
-# JoJo Cloud Security
+# AWS Security Specialty exam Labs
 
 A technical documentation portal for my AWS security labs, infrastructure as code, and hands-on cloud security learning.
 
