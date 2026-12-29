@@ -46,7 +46,9 @@ markdown_extensions:
           format: !!python/name:pymdownx.superfences.fence_code_format
 
 nav:
-  - Home: index.md
+  - Home:
+      - Overview: index.md
+      - HowTo: howto.md
   - AWS Security Specialty exam Labs:
       - Lab catalog: aws-labs/index.md
   - Terraform: terraform/index.md

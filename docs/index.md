@@ -4,6 +4,7 @@ A technical documentation portal for my AWS security labs, infrastructure as cod
 
 ## Explore
 
+- [HowTo](howto.md) — maintain, validate and publish this website
 - [AWS Security Labs](aws-labs/index.md) — SCS-C03 study topics and lab catalog
 - [Terraform](terraform/index.md) — reusable infrastructure patterns and project links
 - [Lab documentation template](guides/lab-template.md) — a consistent structure for new lab versions
