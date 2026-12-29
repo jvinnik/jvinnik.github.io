@@ -1,4 +1,4 @@
-site_name: JoJo Cloud Security
+site_name: AWS Security Specialty exam Labs
 site_description: AWS security labs, infrastructure as code, and technical notes
 site_url: https://jvinnik.github.io/
 repo_url: https://github.com/jvinnik/jvinnik.github.io
@@ -47,7 +47,7 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - AWS Security Labs:
+  - AWS Security Specialty exam Labs:
       - Lab catalog: aws-labs/index.md
   - Terraform: terraform/index.md
   - Templates:
